@@ -72,7 +72,7 @@ document_id, project_id, project_name, publish_date, outlet, stance_code, frame_
 1. Copy `config/paths.example.yml` to `config/paths.yml`.
 2. Point the local paths to your own offline source archive.
 3. Install dependencies with `pip install -r requirements.txt`.
-4. Run the numbered scripts in `scripts/` from the repository root.
+4. Run the downstream scripts (`04`–`07`) from the repository root (`07_validation_checks.py` runs read-only integrity checks by default; scripts `04`–`06` enforce `overwrite_outputs: false` from `config/run_params.yml` unless `--overwrite` is passed). Scripts `01`–`03` require offline raw exports/full text and raise `FileNotFoundError` when those private sources are absent instead of overwriting committed tables.
 
 The current public repo preserves the structure of the workflow, but not every private or licensed upstream source file needed for a full rerun. See [`docs/rebuild_corpus.md`](docs/rebuild_corpus.md) and [`docs/data_access.md`](docs/data_access.md) for the missing pieces.
 

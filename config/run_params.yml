@@ -1,8 +1,9 @@
 project_name: master-thesis
 sample_size: 0
-random_seed: 42
+validation_sample_size: 100
+random_seed: 20260206
 llm_model: gpt-4.1
-batch_size: 25
+batch_size: 20
 temperature: 0.0
 min_validation_share: 0.1
 overwrite_outputs: false
