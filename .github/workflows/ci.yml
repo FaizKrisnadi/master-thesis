@@ -20,6 +20,6 @@ jobs:
       - name: Syntax check
         run: python -m py_compile scripts/*.py tests/*.py
       - name: Run test suite
-        run: pytest -v
+        run: python -m pytest -v
       - name: Run validation checks
         run: python scripts/07_validation_checks.py
