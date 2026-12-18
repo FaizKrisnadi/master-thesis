@@ -45,9 +45,12 @@ Using the 100-article agreement summary:
 These results are mirrored in compact form in
 `data/diagnostics/validation_summary.csv`.
 
+## Model Provenance Note
+
+- `data/processed/coded_outputs.csv` currently records `coder = final_thesis_labels` and `model_name = unspecified_llm_assisted_workflow` across all 762 rows because the offline thesis export omitted per-row model snapshot identifiers.
+- The 100-article fixed-subset validation (`random_seed: 20260206`, `validation_sample_size: 100`) compared ChatGPT, Claude, and Gemini outputs, summarized in `data/diagnostics/validation_summary.csv`.
+- `config/run_params.yml` aligns the scripted API replay path (`scripts/03_run_llm_coding.py`) with `llm_model: gpt-4.1`, `batch_size: 20`, `temperature: 0.0`, and `random_seed: 20260206` (matching `prompts/llm_coding_prompt.md` and `prompts/validation_prompt.md`).
+
 ## Current Limitation
 
-This repo does not yet contain the exact production prompt text or the original
-orchestration code that generated the final labels. The current documentation
-captures the measurement logic and validation evidence, but not the full prompt
-replay path.
+This repo does not yet contain the offline full-text corpus or the per-row model snapshot log from the original interactive thesis run. `scripts/03_run_llm_coding.py` documents and implements the reproducible OpenAI API batch runner when an offline full-text corpus is supplied locally.
