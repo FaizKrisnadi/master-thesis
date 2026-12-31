@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Krisnadi"
     given-names: "Faiz"
-repository-code: "https://github.com/faizkrisnadi/master-thesis"
+repository-code: "https://github.com/FaizKrisnadi/master-thesis"
 license: "MIT"
 version: "0.1.0"
 date-released: 2026-03-07
